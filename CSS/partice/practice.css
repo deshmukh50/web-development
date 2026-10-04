@@ -1,0 +1,43 @@
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+
+    animation-name: widthanimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: Infinite;
+    animation-direction: normal;
+
+    animation: widthanimation 2s ease-in 0s infinite normal;
+    
+}
+
+@keyframes widthanimation {
+    from {
+        width: 10px;
+    }
+    to {
+        width: 300px;
+    }
+}
+@keyframes fontanimation {
+    from {
+        font-size: 20px;
+    }
+    to {
+        font-size: 40px;
+    }
+}
+
+@keyframes coloranimation {
+   0% {
+        background-color: pink;
+    }
+    50% {
+        background-color: yellow;
+    }
+    100% {
+        background-color: green;
+    }

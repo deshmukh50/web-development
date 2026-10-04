@@ -1,21 +1,5 @@
-/*universal selector*/
-*{
-    font-family:'Courier New';
-}
-
-/*element selector*/
-h1{
-    color:#1b74e4;
-}
-
-/*id selector*/
-#searchbtn{
-    background-color: black;
-    color: white;
-}
-
-/*class selector*/
-.userbtn{
-    background-color: aqua;
-    color: black;
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: babypink;
 }
